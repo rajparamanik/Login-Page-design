@@ -25,12 +25,8 @@ You only need a modern web browser (like Chrome, Firefox, or Edge) and a code ed
 ### Installation & Running
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
-   ```
-2. **Navigate to the project directory:**
-   ```bash
-   cd YOUR_REPOSITORY_NAME
-   ```
+   git clone https://github.com/rajparamanik/Login-Page-design.git
+   
 3. **Open the project:**
    Simply double-click the `index.html` file to view it directly in your browser, or open the folder in your preferred text editor.
 
